@@ -10,19 +10,21 @@ This project utilizes **MediaPipe** for multi-modal landmark extraction, normali
 
 The project is structured around 4 major pillars:
 
-[ Webcam / Video Input ]
-│
-▼
+```text
+[ Webcam / Video Input ] 
+       │
+       ▼
 [ MediaPipe Framework ] ──► Extracts 2D/3D Landmarks (Hands + Body Pose)
-│
-▼
+       │
+       ▼
 [ Data Pipeline ] ───────► Spatial Normalization & Uniform Temporal Sampling (30 frames)
-│
-▼
+       │
+       ▼
 [ Deep Learning LSTM ] ──► Sequential Multi-class Classification (Softmax output)
-│
-▼
+       │
+       ▼
 [ Gradio Interface ] ────► Real-Time Sliding Window Video Inference & UI
+```
 
 
 ### 1. Multi-Modal Feature Extraction & Spatial Normalization
