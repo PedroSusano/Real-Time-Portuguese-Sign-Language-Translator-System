@@ -1,0 +1,10 @@
+# Ignorar os dados coletados das webcams
+dados_gestos_pose_hands/
+*.npy
+
+# Ignorar o modelo treinado pesado
+*.h5
+
+# Ignorar pastas virtuais do python ou cache
+__pycache__/
+.venv/
